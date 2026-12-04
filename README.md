@@ -24,12 +24,12 @@ Wymagany Android 8.0 lub nowszy. Aplikacja sama informuje o nowych wersjach. Opi
 - powiadomienia: ceny na jutro, ceny ujemne, tanie / drogie godziny, przypomnienie przed najtańszym oknem, poranne podsumowanie,
 - ceny netto lub brutto (z VAT), trzy motywy kolorystyczne.
 
-**W mojeRCE Premium** ([mojerce.pl/premium](https://www.mojerce.pl/premium/))
-- **widżet na ekranie głównym** – cena teraz, minimum i maksimum dnia, wykres doby,
+**W mojeRCE Premium** – dla patronów projektu na Patronite ([progi wsparcia: mojerce.pl/premium](https://www.mojerce.pl/premium/))
+- **widżet na ekranie głównym** – cena teraz, minimum i maksimum dnia, wykres doby (od 10 zł: 1 urządzenie, od 20 zł: 4 urządzenia),
 - aplikacja bez próśb o wsparcie,
-- na stronie: kalkulator fotowoltaiki na danych PVGIS, mapa cen, porównania, eksport danych i API.
+- od 40 zł także narzędzia na stronie: heatmapa, profil miesięczny i dobowy, porównanie lat, kalkulator fotowoltaiki na danych PVGIS, eksport danych (5 urządzeń).
 
-Logowanie w aplikacji: adres e-mail użyty przy zakupie → 6-cyfrowy kod z wiadomości (bez hasła). Jedno konto działa na najwyżej 5 urządzeniach.
+Logowanie w aplikacji: adres e-mail podany na Patronite → 6-cyfrowy kod z wiadomości (bez hasła).
 
 ## Instalacja
 
